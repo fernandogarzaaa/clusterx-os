@@ -44,7 +44,7 @@ dependencies = [
 [project.optional-dependencies]
 dev = [
   "build==1.6.1",
-  "mypy==2.4.0",
+  "mypy==2.4.1",
   "pytest==9.0.3",
   "pytest-cov==7.1.0",
   "ruff==0.16.10",
