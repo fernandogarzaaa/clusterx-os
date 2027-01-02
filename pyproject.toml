@@ -38,7 +38,7 @@ dependencies = [
   "python-multipart==0.0.32",
   "sqlalchemy==2.1.10",
   "tzdata==2026.5",
-  "uvicorn[standard]==0.54.0",
+  "uvicorn[standard]==0.58.0",
 ]
 
 [project.optional-dependencies]
